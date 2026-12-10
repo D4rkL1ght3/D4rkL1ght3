@@ -6,6 +6,7 @@ I’m a Computer Science student specializing in Game Application & Technology. 
 ## 🎮 Game Projects
 | [Retropunk 👾🔫](https://d4rkl1ght3.itch.io/retropunk) |
 |:---:|
+| ![Retropunk](./images/RetropunkGameplay.gif) |
 | **Description:** A cyberpunk-themed 2D sidescroll shooter game I made as a personal project using Unity Engine with a fully functional loadout & shop system where you can select the weapons and items you want to bring into the levels. The game also features enemies and bosses with unique abilities and AI behavior. |
 | [View Repository 🛠️](https://github.com/D4rkL1ght3/Retropunk) |
 
