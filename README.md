@@ -1,5 +1,8 @@
 ## Hi there, I'm Farrell Lim Pirson! 👋
 ### 🕹️ Jr. Game Developer | Game Programmer & Designer
+### 🧑‍💻 About Me
+I’m a Computer Science student specializing in Game Application & Technology. I’m passionate about creating engaging and immersive game experiences, with a strong focus on game design and making gameplay as fun and enjoyable as possible. Through academic, personal and gamejam projects, I’ve gained experience in gameplay design, game mechanics, UI implementation, gameplay programming, object-oriented programming, debugging, and software developing principles.
+
 <!--
 **D4rkL1ght3/D4rkL1ght3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
