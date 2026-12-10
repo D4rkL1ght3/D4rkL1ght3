@@ -2,7 +2,6 @@
 ### 🕹️ Jr. Game Developer | Game Programmer & Designer
 ### 🧑‍💻 About Me
 I’m a Computer Science student specializing in Game Application & Technology. I’m passionate about creating engaging and immersive game experiences, with a strong focus on game design and making gameplay as fun and enjoyable as possible. Through academic, personal and gamejam projects, I’ve gained experience in gameplay design, game mechanics, UI implementation, gameplay programming, object-oriented programming, debugging, and software developing principles.
-:---:
 
 ## 🎮 Game Projects
 | [Retropunk](https://d4rkl1ght3.itch.io/retropunk) |
