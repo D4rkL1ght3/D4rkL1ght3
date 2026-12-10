@@ -6,7 +6,7 @@ I’m a Computer Science student specializing in Game Application & Technology. 
 ## 🎮 Game Projects
 | [Retropunk 👾🔫](https://d4rkl1ght3.itch.io/retropunk) | [Recarded 🃏🤡💩🚽](https://rtonoxx.itch.io/recarded)
 |:---:|:---:|
-| ![Retropunk](./images/RetropunkGameplay.gif) |
+| ![Retropunk](./images/RetropunkGameplay.gif) | ![Recarded](./images/RecardedThumbnail.jpeg) |
 | A cyberpunk-themed 2D sidescroll shooter game I made as a personal project using Unity Engine with a fully functional loadout & shop system where you can select the weapons and items you want to bring into the levels. The game also features enemies and bosses with unique abilities and AI behavior. | A meme-themed tower defense game with card game mechanics, cards are mainly used to upgrade towers but some can also be used to drop onto the battlefield to deal direct damage to the enemies. This game features a fully fledged tower placement system as well as being able to view the stats for that tower, change its targeting priority and sell it. It also features a starting hand randomization system as well as a shop system that features a card gacha system or the standard specific card shop system if you're not feeling lucky. |
 | [View Repository 🛠️](https://github.com/D4rkL1ght3/Retropunk) | [View Repository 🛠️](https://github.com/RtoNox/ReCarded) |
 
