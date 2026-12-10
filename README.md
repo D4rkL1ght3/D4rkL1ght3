@@ -4,7 +4,7 @@
 I’m a Computer Science student specializing in Game Application & Technology. I’m passionate about creating engaging and immersive game experiences, with a strong focus on game design and making gameplay as fun and enjoyable as possible. Through academic, personal and gamejam projects, I’ve gained experience in gameplay design, game mechanics, UI implementation, gameplay programming, object-oriented programming, debugging, and software developing principles.
 
 ## 🎮 Game Projects
-| [Retropunk](https://d4rkl1ght3.itch.io/retropunk) |
+| [Retropunk 👾🔫](https://d4rkl1ght3.itch.io/retropunk) |
 |:---:|
 | **Description:** A cyberpunk-themed 2D sidescroll shooter game I made as a personal project using Unity Engine with a fully functional loadout & shop system where you can select the weapons and items you want to bring into the levels. The game also features enemies and bosses with unique abilities and AI behavior. |
 | [View Repository 🛠️](https://github.com/D4rkL1ght3/Retropunk) |
