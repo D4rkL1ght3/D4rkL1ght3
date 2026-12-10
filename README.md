@@ -1,5 +1,5 @@
 ## Hi there, I'm Farrell Lim Pirson! 👋
-
+# 🕹️ Jr. Game Developer | Game Programmer & Designer
 <!--
 **D4rkL1ght3/D4rkL1ght3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
