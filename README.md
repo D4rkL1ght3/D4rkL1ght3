@@ -23,7 +23,7 @@ I’m a Computer Science student specializing in Game Application & Technology. 
       <img src="./images/RetropunkGameplay.gif" width="100%">
     </td>
     <td width="50%" align="center">
-      <img src="./images/Recarded.gif" width="100%">
+      <img src="./images/RecardedThumbnail.jpeg" width="100%">
     </td>
   </tr>
 
