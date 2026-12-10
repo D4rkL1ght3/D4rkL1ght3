@@ -4,11 +4,58 @@
 I’m a Computer Science student specializing in Game Application & Technology. I’m passionate about creating engaging and immersive game experiences, with a strong focus on game design and making gameplay as fun and enjoyable as possible. Through academic, personal and gamejam projects, I’ve gained experience in gameplay design, game mechanics, UI implementation, gameplay programming, object-oriented programming, debugging, and software developing principles.
 
 ## 🎮 Game Projects
-| [Retropunk 👾🔫](https://d4rkl1ght3.itch.io/retropunk) | [Recarded 🃏🤡💩🚽](https://rtonoxx.itch.io/recarded)
-|:---:|:---:|
-| ![Retropunk](./images/RetropunkGameplay.gif) | ![Recarded](./images/RecardedThumbnail.jpeg) |
-| A cyberpunk-themed 2D sidescroll shooter game I made as a personal project using Unity Engine with a fully functional loadout & shop system where you can select the weapons and items you want to bring into the levels. The game also features enemies and bosses with unique abilities and AI behavior. | A meme-themed tower defense game with card game mechanics, cards are mainly used to upgrade towers but some can also be used to drop onto the battlefield to deal direct damage to the enemies. This game features a fully fledged tower placement system as well as being able to view the stats for that tower, change its targeting priority and sell it. It also features a starting hand randomization system as well as a shop system that features a card gacha system or the standard specific card shop system if you're not feeling lucky. |
-| [View Repository 🛠️](https://github.com/D4rkL1ght3/Retropunk) | [View Repository 🛠️](https://github.com/RtoNox/ReCarded) |
+<table width="100%">
+  <tr>
+    <th width="50%">
+      <a href="https://d4rkl1ght3.itch.io/retropunk">
+        Retropunk 👾🔫
+      </a>
+    </th>
+    <th width="50%">
+      <a href="https://rtonoxx.itch.io/recarded">
+        Recarded 🃏👹
+      </a>
+    </th>
+  </tr>
+
+  <tr>
+    <td width="50%" align="center">
+      <img src="./images/RetropunkGameplay.gif" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="./images/Recarded.gif" width="100%">
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" align="center">
+      A cyberpunk-themed 2D sidescroll shooter game
+      made as a personal project using Unity Engine.
+      Features a functional loadout and shop system,
+      enemies, bosses, unique abilities and AI behavior.
+    </td>
+    <td width="50%" align="center">
+      A meme-themed tower defense game with card game
+      mechanics. Features tower placement, targeting
+      priorities, tower upgrades, card randomization
+      and multiple shop systems.
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://github.com/D4rkL1ght3/Retropunk">
+        View Repository 🛠️
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/RtoNox/ReCarded">
+        View Repository 🛠️
+      </a>
+    </td>
+  </tr>
+</table>
+
 
 <!--
 **D4rkL1ght3/D4rkL1ght3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
