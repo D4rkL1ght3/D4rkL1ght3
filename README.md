@@ -57,12 +57,12 @@ I’m a Computer Science student specializing in Game Application & Technology. 
 
   <tr>
     <th width="50%">
-      <a href="https://d4rkl1ght3.itch.io/retropunk">
+      <a href="https://rtonoxx.itch.io/in-depths">
         InDepths 🌊🤿
       </a>
     </th>
     <th width="50%">
-      <a href="https://rtonoxx.itch.io/in-depths">
+      <a href="https://rtonoxx.itch.io/survaive">
         SurvAIve 🤖🔫
       </a>
     </th>
