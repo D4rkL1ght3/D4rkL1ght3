@@ -88,12 +88,12 @@ I’m a Computer Science student specializing in Game Application & Technology. 
 
   <tr>
     <td align="center">
-      <a href="https://github.com/RtoNox/SurvAIve">
+      <a href="https://github.com/RtoNox/InDepths">
         View Repository 🛠️
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/RtoNox/InDepths">
+      <a href="https://github.com/RtoNox/SurvAIve">
         View Repository 🛠️
       </a>
     </td>
