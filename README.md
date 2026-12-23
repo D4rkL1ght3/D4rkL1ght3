@@ -54,6 +54,50 @@ I’m a Computer Science student specializing in Game Application & Technology. 
       </a>
     </td>
   </tr>
+
+  <tr>
+    <th width="50%">
+      <a href="https://d4rkl1ght3.itch.io/retropunk">
+        InDepths 🌊🤿
+      </a>
+    </th>
+    <th width="50%">
+      <a href="https://rtonoxx.itch.io/in-depths">
+        SurvAIve 🤖🔫
+      </a>
+    </th>
+  </tr>
+
+  <tr>
+    <td width="50%" align="center">
+      <img src="./images/RetropunkGameplay.gif" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="./images/RecardedThumbnail.jpeg" width="100%">
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" align="center">
+      A top-down resource management survival horror game set in the ocean depths where the goal is to catch fish and sell them to buy more submarine upgrades so you can progress deeper into the depths.
+    </td>
+    <td width="50%" align="center">
+      An endless top-down shooter game where you need to survive against waves of robots that progressively get stronger as time goes on, making it harder to "survAIve".
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://github.com/RtoNox/SurvAIve">
+        View Repository 🛠️
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/RtoNox/InDepths">
+        View Repository 🛠️
+      </a>
+    </td>
+  </tr>
 </table>
 
 ## 🛠️ Technical Skills
